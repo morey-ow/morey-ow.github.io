@@ -53,8 +53,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 /* Home */
 .title { padding-block: clamp(16px, 2vw, 28px) 0; }
 .title p { max-width: 46em; }
-.title h1 { font-size: clamp(46px, 6vw, 74px); line-height: 1; }
-.title .role { color: var(--blue); font-size: 22px; line-height: 1.35; }
+.title h1 { font-size: 28px; line-height: 1.2; }
+.title .role { color: var(--blue); font-size: 19px; line-height: 1.35; }
 .pictures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 40px; padding-block: 32px clamp(32px, 4vw, 48px); }
 .pictures figure { margin: 0; }
 .pictures img { display: block; width: 100%; aspect-ratio: 650 / 510; object-fit: contain; }
