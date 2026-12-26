@@ -1,25 +1,115 @@
 <!DOCTYPE html>
-<html>
-    <head>
-    <link rel="stylesheet" href="css/main.css">
-    <script src="components/header.js" type="text/javascript" defer></script>
-    <my-header> </my-header>
-
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yogesh More, mathematics</title>
+  <meta name="description" content="Yogesh More, Associate Professor of Mathematics at SUNY Old Westbury. Geometry textbook, video lectures and research.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
 </head>
-
-    <body>
-            <h1> Yogesh More webpage </h1>
-            <p> Associate Professor of Mathematics<br>
-                SUNY Old Westbury <br>
-            Old Westbury, New York </p>
-              
-                
-              <p>  My interests are in number theory, algebraic geometry, and 
-                little bit of machine learning. 
-        <p> Book a Zoom meeting with me via <a href="https://www.calendly.com"> Calendly link.</a></p>
-        
-        <p> Email: morey@oldwestbury.edu</p>
-    </body>
-
-
+<body>
+  <aside class="made" aria-label="Disclosure"><p class="wrap"><b>Disclosure:</b> Everything here (other than the old research papers) was made with AI (mostly Claude, some Gemini). Which means Claude did all the work, I did basically nothing.</p></aside>
+  <a class="skip" href="#main">Skip to the content</a>
+  <header class="wrap bar">
+    <a class="name" href="index.html">Yogesh More</a>
+    <nav aria-label="Main">
+      <a href="videos.html">Videos</a>
+      <a href="research.html">Research</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="wrap title">
+      <div>
+        <h1>Yogesh More</h1>
+        <p class="role">Associate Professor of Mathematics<br>SUNY Old Westbury, New York</p>
+        <p>My primary mathematical interests are number theory and algebraic geometry, and I have a burgeoning (quasi-mathematical) interest in financial markets. Lately I have started using AI to help me and my students learn mathematics.</p>
+      </div>
+    </div>
+    <div class="wrap pictures">
+      <figure>
+      <svg class="figure" id="pascal" data-angles="34.6 -155.2 82.5 -39.7 142.9 -97.8" viewBox="-325 -255 650 510" role="img" aria-label="Pascal’s theorem: the opposite sides of a hexagon inscribed in an ellipse meet at three points L, M and N on one line">
+        <ellipse rx="270" ry="205" fill="none" stroke="#8a8f98" stroke-width="3"/>
+        <line x1="222.2" y1="-116.4" x2="-245.1" y2="86.0" stroke="#58C4DD" stroke-width="4" stroke-linecap="round"/>
+        <line x1="207.7" y1="130.9" x2="-215.3" y2="-123.7" stroke="#58C4DD" stroke-width="4" stroke-linecap="round"/>
+        <line x1="-245.1" y1="86.0" x2="35.2" y2="-203.2" stroke="#C792EA" stroke-width="4" stroke-linecap="round"/>
+        <line x1="-215.3" y1="-123.7" x2="-36.6" y2="203.1" stroke="#C792EA" stroke-width="4" stroke-linecap="round"/>
+        <line x1="35.2" y1="-203.2" x2="207.7" y2="130.9" stroke="#83C167" stroke-width="4" stroke-linecap="round"/>
+        <line x1="-36.6" y1="203.1" x2="222.2" y2="-116.4" stroke="#83C167" stroke-width="4" stroke-linecap="round"/>
+        <line x1="-306.2" y1="-9.3" x2="305.8" y2="-9.2" stroke="#FFD166" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="222.2" cy="-116.4" r="7" fill="#fff"/><text x="242.2" y="-124.6" fill="#fff">A</text>
+        <circle cx="-245.1" cy="86.0" r="7" fill="#fff"/><text x="-268.2" y="110.0" fill="#fff">B</text>
+        <circle cx="35.2" cy="-203.2" r="7" fill="#fff"/><text x="37.9" y="-220.1" fill="#fff">C</text>
+        <circle cx="207.7" cy="130.9" r="7" fill="#fff"/><text x="226.0" y="160.9" fill="#fff">D</text>
+        <circle cx="-215.3" cy="-123.7" r="7" fill="#fff"/><text x="-234.5" y="-132.7" fill="#fff">E</text>
+        <circle cx="-36.6" cy="203.1" r="7" fill="#fff"/><text x="-39.4" y="240.0" fill="#fff">F</text>
+        <circle cx="-25.2" cy="-9.2" r="9.5" fill="#FFD166"/><text x="-21.7" y="-39.1" fill="#FFD166">L</text>
+        <circle cx="-152.8" cy="-9.3" r="9.5" fill="#FFD166"/><text x="-145.8" y="-38.6" fill="#FFD166">M</text>
+        <circle cx="135.4" cy="-9.2" r="9.5" fill="#FFD166"/><text x="131.9" y="40.6" fill="#FFD166">N</text>
+      </svg>
+        <figcaption><b>Pascal’s theorem.</b> Opposite sides of a hexagon in a conic meet on one line. <a href="https://claude.ai/artifact/8r1SgtC67aRTmg1kVKuFBP#video-11-pascals-theorem">Watch the video</a></figcaption>
+        <p class="play"><span id="pascal-hint" hidden>Drag the white points.</span> <button type="button" id="pascal-reset" hidden>Start again</button></p>
+        <p class="note" id="pascal-note" role="status"></p>
+      </figure>
+      <figure>
+        <img id="cubic" src="img/cubic-27-lines.webp" width="800" height="800" alt="A curved blue surface with holes, crossed by 27 straight lines, 15 yellow and 12 white.">
+        <figcaption><b>27 lines on a cubic surface.</b> Every smooth cubic surface contains exactly 27 lines over the complex numbers. On this one, the Clebsch cubic, all 27 are real.</figcaption>
+        <p class="play" id="cubic-controls" hidden><span>Drag to turn.</span> <button type="button" id="cubic-reset">Start again</button></p>
+      </figure>
+      <figure>
+        <svg class="figure" id="canvas3d" viewBox="-325 -255 650 510" role="img" aria-label="An eye E, a canvas standing in front of it, and a tiled floor behind the canvas. Lines of sight carry one orange tile to the canvas. Arrow keys turn the picture."><polygon points="-5.4,-129.9 44.9,-111.2 88.4,-129.9 38.5,-146.4" stroke-linejoin="round" fill="#24505f" fill-opacity="0.5" stroke="#14161c" stroke-width="1"></polygon><polygon points="44.9,-111.2 102.3,-89.9 144.8,-111.2 88.4,-129.9" stroke-linejoin="round" fill="#58C4DD" fill-opacity="0.5" stroke="#14161c" stroke-width="1"></polygon><polygon points="102.3,-89.9 168.4,-65.3 209.3,-89.9 144.8,-111.2" stroke-linejoin="round" fill="#24505f" fill-opacity="0.5" stroke="#14161c" stroke-width="1"></polygon><polygon points="168.4,-65.3 245.3,-36.6 283.5,-65.3 209.3,-89.9" stroke-linejoin="round" fill="#58C4DD" fill-opacity="0.5" stroke="#14161c" stroke-width="1"></polygon><polygon points="-55.0,-111.2 -4.7,-89.9 44.9,-111.2 -5.4,-129.9" stroke-linejoin="round" fill="#58C4DD" fill-opacity="0.5" stroke="#14161c" stroke-width="1"></polygon><polygon points="-4.7,-89.9 53.2,-65.3 102.3,-89.9 44.9,-111.2" stroke-linejoin="round" fill="#24505f" fill-opacity="0.5" stroke="#14161c" stroke-width="1"></polygon><polygon points="53.2,-65.3 120.8,-36.6 168.4,-65.3 102.3,-89.9" stroke-linejoin="round" fill="#58C4DD" fill-opacity="0.5" stroke="#14161c" stroke-width="1"></polygon><polygon points="120.8,-36.6 200.4,-2.9 245.3,-36.6 168.4,-65.3" stroke-linejoin="round" fill="#24505f" fill-opacity="0.5" stroke="#14161c" stroke-width="1"></polygon><polygon points="-111.7,-89.9 -61.9,-65.3 -4.7,-89.9 -55.0,-111.2" stroke-linejoin="round" fill="#24505f" fill-opacity="0.5" stroke="#14161c" stroke-width="1"></polygon><polygon points="-61.9,-65.3 -3.8,-36.6 53.2,-65.3 -4.7,-89.9" stroke-linejoin="round" fill="#58C4DD" fill-opacity="0.5" stroke="#14161c" stroke-width="1"></polygon><polygon points="-3.8,-36.6 64.6,-2.9 120.8,-36.6 53.2,-65.3" stroke-linejoin="round" fill="#ff8a5c" fill-opacity="1" stroke="#14161c" stroke-width="1"></polygon><polygon points="64.6,-2.9 146.5,37.6 200.4,-2.9 120.8,-36.6" stroke-linejoin="round" fill="#58C4DD" fill-opacity="0.5" stroke="#14161c" stroke-width="1"></polygon><polygon points="-177.0,-65.3 -128.4,-36.6 -61.9,-65.3 -111.7,-89.9" stroke-linejoin="round" fill="#58C4DD" fill-opacity="0.5" stroke="#14161c" stroke-width="1"></polygon><polygon points="-128.4,-36.6 -71.2,-2.9 -3.8,-36.6 -61.9,-65.3" stroke-linejoin="round" fill="#24505f" fill-opacity="0.5" stroke="#14161c" stroke-width="1"></polygon><polygon points="-71.2,-2.9 -2.6,37.6 64.6,-2.9 -3.8,-36.6" stroke-linejoin="round" fill="#58C4DD" fill-opacity="0.5" stroke="#14161c" stroke-width="1"></polygon><polygon points="-2.6,37.6 80.9,86.8 146.5,37.6 64.6,-2.9" stroke-linejoin="round" fill="#24505f" fill-opacity="0.5" stroke="#14161c" stroke-width="1"></polygon><polygon points="-253.0,-36.6 -206.9,-2.9 -128.4,-36.6 -177.0,-65.3" stroke-linejoin="round" fill="#24505f" fill-opacity="0.5" stroke="#14161c" stroke-width="1"></polygon><polygon points="-206.9,-2.9 -151.8,37.6 -71.2,-2.9 -128.4,-36.6" stroke-linejoin="round" fill="#58C4DD" fill-opacity="0.5" stroke="#14161c" stroke-width="1"></polygon><polygon points="-151.8,37.6 -84.5,86.8 -2.6,37.6 -71.2,-2.9" stroke-linejoin="round" fill="#24505f" fill-opacity="0.5" stroke="#14161c" stroke-width="1"></polygon><polygon points="-84.5,86.8 -0.8,148.1 80.9,86.8 -2.6,37.6" stroke-linejoin="round" fill="#58C4DD" fill-opacity="0.5" stroke="#14161c" stroke-width="1"></polygon><polyline points="-158.5,-23.0 -3.8,-36.6" fill="none" stroke="#ff8a5c" stroke-width="2" stroke-linecap="round"></polyline><polyline points="-136.8,-9.1 64.6,-2.9" fill="none" stroke="#ff8a5c" stroke-width="2" stroke-linecap="round"></polyline><polyline points="-143.2,-20.8 120.8,-36.6" fill="none" stroke="#ff8a5c" stroke-width="2" stroke-linecap="round"></polyline><polyline points="-159.4,-31.0 53.2,-65.3" fill="none" stroke="#ff8a5c" stroke-width="2" stroke-linecap="round"></polyline><polygon points="-283.5,-162.2 22.6,-3.4 18.5,162.2 -261.4,-42.7" stroke-linejoin="round" fill="#fff" fill-opacity="0.1" stroke="#fff" stroke-width="3"></polygon><polygon points="-184.2,-50.9 -172.3,-43.5 -170.6,-45.4 -180.7,-51.6" stroke-linejoin="round" fill="#24505f" fill-opacity="0.95" stroke="#14161c" stroke-width="1"></polygon><polygon points="-172.3,-43.5 -159.9,-35.8 -160.3,-39.0 -170.6,-45.4" stroke-linejoin="round" fill="#58C4DD" fill-opacity="0.95" stroke="#14161c" stroke-width="1"></polygon><polygon points="-159.9,-35.8 -147.0,-27.8 -149.5,-32.4 -160.3,-39.0" stroke-linejoin="round" fill="#24505f" fill-opacity="0.95" stroke="#14161c" stroke-width="1"></polygon><polygon points="-147.0,-27.8 -133.5,-19.4 -138.4,-25.5 -149.5,-32.4" stroke-linejoin="round" fill="#58C4DD" fill-opacity="0.95" stroke="#14161c" stroke-width="1"></polygon><polygon points="-189.3,-49.8 -174.7,-40.6 -172.3,-43.5 -184.2,-50.9" stroke-linejoin="round" fill="#58C4DD" fill-opacity="0.95" stroke="#14161c" stroke-width="1"></polygon><polygon points="-174.7,-40.6 -159.4,-31.0 -159.9,-35.8 -172.3,-43.5" stroke-linejoin="round" fill="#24505f" fill-opacity="0.95" stroke="#14161c" stroke-width="1"></polygon><polygon points="-159.4,-31.0 -143.2,-20.8 -147.0,-27.8 -159.9,-35.8" stroke-linejoin="round" fill="#58C4DD" fill-opacity="0.95" stroke="#14161c" stroke-width="1"></polygon><polygon points="-143.2,-20.8 -126.1,-10.0 -133.5,-19.4 -147.0,-27.8" stroke-linejoin="round" fill="#24505f" fill-opacity="0.95" stroke="#14161c" stroke-width="1"></polygon><polygon points="-197.6,-48.1 -178.7,-36.0 -174.7,-40.6 -189.3,-49.8" stroke-linejoin="round" fill="#24505f" fill-opacity="0.95" stroke="#14161c" stroke-width="1"></polygon><polygon points="-178.7,-36.0 -158.5,-23.0 -159.4,-31.0 -174.7,-40.6" stroke-linejoin="round" fill="#58C4DD" fill-opacity="0.95" stroke="#14161c" stroke-width="1"></polygon><polygon points="-158.5,-23.0 -136.8,-9.1 -143.2,-20.8 -159.4,-31.0" stroke-linejoin="round" fill="#ff8a5c" fill-opacity="1" stroke="#14161c" stroke-width="1"></polygon><polygon points="-136.8,-9.1 -113.5,5.8 -126.1,-10.0 -143.2,-20.8" stroke-linejoin="round" fill="#58C4DD" fill-opacity="0.95" stroke="#14161c" stroke-width="1"></polygon><polygon points="-213.2,-44.9 -186.3,-27.0 -178.7,-36.0 -197.6,-48.1" stroke-linejoin="round" fill="#58C4DD" fill-opacity="0.95" stroke="#14161c" stroke-width="1"></polygon><polygon points="-186.3,-27.0 -156.7,-7.3 -158.5,-23.0 -178.7,-36.0" stroke-linejoin="round" fill="#24505f" fill-opacity="0.95" stroke="#14161c" stroke-width="1"></polygon><polygon points="-156.7,-7.3 -123.9,14.5 -136.8,-9.1 -158.5,-23.0" stroke-linejoin="round" fill="#58C4DD" fill-opacity="0.95" stroke="#14161c" stroke-width="1"></polygon><polygon points="-123.9,14.5 -87.4,38.8 -113.5,5.8 -136.8,-9.1" stroke-linejoin="round" fill="#24505f" fill-opacity="0.95" stroke="#14161c" stroke-width="1"></polygon><polygon points="-253.0,-36.6 -206.9,-2.9 -186.3,-27.0 -213.2,-44.9" stroke-linejoin="round" fill="#24505f" fill-opacity="0.95" stroke="#14161c" stroke-width="1"></polygon><polygon points="-206.9,-2.9 -151.8,37.6 -156.7,-7.3 -186.3,-27.0" stroke-linejoin="round" fill="#58C4DD" fill-opacity="0.95" stroke="#14161c" stroke-width="1"></polygon><polygon points="-151.8,37.6 -84.5,86.8 -123.9,14.5 -156.7,-7.3" stroke-linejoin="round" fill="#24505f" fill-opacity="0.95" stroke="#14161c" stroke-width="1"></polygon><polygon points="-84.5,86.8 -0.8,148.1 -87.4,38.8 -123.9,14.5" stroke-linejoin="round" fill="#58C4DD" fill-opacity="0.95" stroke="#14161c" stroke-width="1"></polygon><polyline points="-276.2,-123.0 21.2,52.9" fill="none" stroke="#C792EA" stroke-width="3.5" stroke-linecap="round"></polyline><polyline points="-269.5,-13.2 -158.5,-23.0" fill="none" stroke="#ff8a5c" stroke-width="2" stroke-linecap="round"></polyline><polyline points="-269.5,-13.2 -136.8,-9.1" fill="none" stroke="#ff8a5c" stroke-width="2" stroke-linecap="round"></polyline><polyline points="-269.5,-13.2 -143.2,-20.8" fill="none" stroke="#ff8a5c" stroke-width="2" stroke-linecap="round"></polyline><polyline points="-269.5,-13.2 -159.4,-31.0" fill="none" stroke="#ff8a5c" stroke-width="2" stroke-linecap="round"></polyline><polyline points="-269.5,-13.2 -249.9,86.8" fill="none" stroke="#8a8f98" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 8"></polyline><circle cx="-269.4707675738208" cy="-13.186751471641276" r="9" fill="#FFD166"></circle><text x="-293.4707675738208" y="-3.1867514716412764" fill="#FFD166">E</text></svg>
+        <figcaption><b>The artist’s canvas.</b> Lines of sight carry a tiled floor onto the canvas. <a href="https://claude.ai/artifact/8r1SgtC67aRTmg1kVKuFBP#video-11-the-artists-canvas">Watch the video</a></figcaption>
+        <div class="play" id="canvas-controls" hidden>
+          <label for="canvas-slide">Floor to canvas</label> <input type="range" id="canvas-slide" min="0" max="1" step="0.005" value="1">
+          <span>Drag to turn.</span> <button type="button" id="canvas-view">View from E</button>
+        </div>
+      </figure>
+    </div>
+    <script src="js/cubic.js"></script>
+    <script src="js/canvas.js"></script>
+    <script src="js/pascal.js"></script>
+    <div class="wrap">
+      <section class="row">
+        <h2>Geometry for future teachers</h2>
+        <div>
+          <p class="lead">An interactive textbook in twelve chapters, from what geometry is to the sphere, circles, inversion and the hyperbolic plane. Every chapter has figures to drag, full proofs, practice problems with solutions and video lectures.</p>
+          <p class="start"><a class="button" href="https://claude.ai/artifact/8r1SgtC67aRTmg1kVKuFBP">Open the book</a> 12 chapters, 98 video lectures</p>
+        </div>
+      </section>
+      <section class="row">
+        <h2>Research</h2>
+        <div>
+        <ul class="list">
+          <li><div><a href="papers/more-spencer-paper.pdf">A Generalization of Schauz and Brink’s Restricted Variable Version of Chevalley’s Theorem</a><small>With C. Spencer. Integers</small></div><time>2017</time></li>
+          <li><div><a href="papers/lo-more-examples-of-stable-objects.pdf">Some Examples of Tilt-stable Objects on Threefolds</a><small>With J. Lo. Communications in Algebra</small></div><time>2016</time></li>
+          <li><div><a href="papers/more%20edidin%20proceedings.pdf">Integration on Artin Toric Stacks</a><small>With D. Edidin. Proceedings of the American Mathematical Society</small></div><time>2013</time></li>
+          <li><div><a href="papers/edidin%20more%20mmj.pdf">Partial Desingularizations of Good Moduli Spaces of Artin Toric Stacks</a><small>With D. Edidin. Michigan Mathematical Journal</small></div><time>2012</time></li>
+          <li><div><a href="papers/arc%20valuations.pdf">Arc Valuations on Smooth Varieties</a><small>Journal of Algebra</small></div><time>2009</time></li>
+        </ul>
+        </div>
+      </section>
+      <section class="row">
+        <h2>Videos</h2>
+        <div>
+        <ul class="videos">
+        <li><a href="https://claude.ai/artifact/8r1SgtC67aRTmg1kVKuFBP#video-7-the-nine-point-circle"><img src="img/video/the-nine-point-circle.jpg" alt="" width="560" height="315" loading="lazy"><strong>The nine-point circle</strong><span>How can one circle pass through nine special points? 5&nbsp;min</span></a></li>
+        <li><a href="https://claude.ai/artifact/8r1SgtC67aRTmg1kVKuFBP#video-10-hyperbolic-tilings"><img src="img/video/hyperbolic-tilings.jpg" alt="" width="560" height="315" loading="lazy"><strong>Hyperbolic tilings</strong><span>How can five right angles make a polygon? 6&nbsp;min</span></a></li>
+        <li><a href="https://claude.ai/artifact/8r1SgtC67aRTmg1kVKuFBP#video-11-desargues-theorem"><img src="img/video/desargues-theorem.jpg" alt="" width="560" height="315" loading="lazy"><strong>Desargues’ theorem</strong><span>How do you draw a line to a point that is off the paper? 5&nbsp;min</span></a></li>
+        </ul>
+          <p><a href="videos.html">See all 98 geometry videos</a></p>
+        </div>
+      </section>
+      <section class="row">
+        <h2>About</h2>
+        <div>
+          <p>I have been at SUNY Old Westbury since 2011. I received a B.S. from MIT in 2003 and a Ph.D. from the University of Michigan in 2008, and was a postdoc at the University of Missouri-Columbia from 2008 to 2011. <a href="about.html">More about me</a></p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap"><span>Yogesh More, SUNY Old Westbury</span><a href="mailto:morey@oldwestbury.edu">morey@oldwestbury.edu</a></div>
+  </footer>
+</body>
 </html>

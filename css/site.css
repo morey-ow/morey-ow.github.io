@@ -1,0 +1,99 @@
+/* The lettering of the video lectures (Computer Modern) */
+@font-face { font-family: "Computer Modern"; src: url(../fonts/KaTeX_Main-Regular.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Computer Modern"; src: url(../fonts/KaTeX_Main-Bold.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Computer Modern Math"; src: url(../fonts/KaTeX_Math-Italic.woff2) format("woff2"); font-style: italic; font-display: swap; }
+
+/* The colours of the video lectures */
+:root {
+  color-scheme: dark;
+  --bg: #14161c;
+  --ink: #ffffff;
+  --blue: #58c4dd;
+  --yellow: #ffd166;
+  --muted: #a9aeb7;
+  --line: #343842;
+  --serif: "Computer Modern", "Computer Modern Math", "Latin Modern Roman", Georgia, serif;
+}
+
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-padding-top: 24px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 19px/1.5 var(--serif); }
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--blue); }
+a:hover { color: var(--yellow); }
+:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+h1, h2 { margin: 0; font-weight: 400; }
+h1 { font-size: clamp(40px, 5.4vw, 64px); line-height: 1.05; }
+h2 { color: var(--blue); font-size: clamp(27px, 2.7vw, 33px); line-height: 1.15; font-variant-caps: small-caps; }
+p { margin: 16px 0 0; max-width: 40em; }
+
+/* Layout */
+.wrap { max-width: 1160px; margin: 0 auto; padding-inline: clamp(18px, 4vw, 48px); }
+.intro { padding-block: clamp(20px, 3vw, 40px) clamp(36px, 4.5vw, 56px); }
+.row { display: flex; flex-wrap: wrap; gap: 12px 48px; border-top: 1px solid var(--line); padding-top: 22px; margin-bottom: clamp(40px, 5vw, 64px); }
+.row > h2 { flex: 1 1 220px; }
+.row > div { flex: 999 1 560px; }
+.row > div > :first-child { margin-top: 0; }
+.muted { color: var(--muted); }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 12px; top: 12px; background: var(--yellow); color: var(--bg); padding: 10px 16px; }
+
+/* Header and footer */
+.bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; column-gap: 40px; padding-block: 14px; }
+.bar a { padding: 12px 0; color: var(--ink); text-decoration: none; }
+.bar a:hover { color: var(--yellow); }
+.bar nav { display: flex; flex-wrap: wrap; column-gap: clamp(12px, 2vw, 26px); font-size: clamp(17px, 1.5vw, 19px); }
+.bar [aria-current] { box-shadow: inset 0 -2px var(--yellow); }
+footer { border-top: 1px solid var(--line); }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-block: 32px 38px; }
+.made { border-bottom: 1px solid var(--line); background: #1d2028; }
+.made p { margin-block: 0; padding-block: 12px; font-size: 18px; line-height: 1.45; }
+.made b { color: var(--yellow); font-weight: 400; }
+
+/* Home */
+.title { padding-block: clamp(16px, 2vw, 28px) 0; }
+.title p { max-width: 46em; }
+.title h1 { font-size: clamp(46px, 6vw, 74px); line-height: 1; }
+.title .role { color: var(--blue); font-size: 22px; line-height: 1.35; }
+.pictures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 40px; padding-block: 32px clamp(32px, 4vw, 48px); }
+.pictures figure { margin: 0; }
+.pictures img { display: block; width: 100%; aspect-ratio: 650 / 510; object-fit: contain; }
+@media (max-width: 800px) { .pictures { grid-template-columns: minmax(0, 320px); justify-content: center; } }
+.pictures [hidden] { display: none; }
+#cubic-live { display: block; width: 100%; aspect-ratio: 650 / 510; }
+#canvas3d, #cubic-live { cursor: grab; touch-action: pan-y; }
+#canvas3d:active, #cubic-live:active { cursor: grabbing; }
+.play input { width: 130px; height: 32px; accent-color: var(--yellow); }
+.figure { display: block; width: 100%; font: italic 31px "Computer Modern Math", Georgia, serif; text-anchor: middle; }
+.pictures figcaption { margin-top: 10px; color: var(--muted); font-size: 17px; line-height: 1.45; text-align: center; }
+.pictures figcaption b { color: var(--yellow); font-weight: 400; }
+.play { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 14px; margin: 6px auto 0; font-size: 17px; text-align: center; }
+.play button { padding: 10px 4px; border: 0; background: none; color: var(--blue); font: inherit; text-decoration: underline; cursor: pointer; }
+.play button:hover { color: var(--yellow); }
+.note { margin: 0 auto; color: var(--yellow); font-size: 17px; line-height: 1.45; text-align: center; }
+.point { cursor: grab; touch-action: none; outline: none; }
+.figure text { user-select: none; -webkit-user-select: none; pointer-events: none; }
+.point .ring { fill: none; stroke: var(--yellow); stroke-width: 3; opacity: 0; }
+.point:hover .ring, .point:focus .ring { opacity: 1; }
+.held, .held .point { cursor: grabbing; }
+.lead { max-width: none; font-size: clamp(21px, 2vw, 25px); line-height: 1.4; }
+.start { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; color: var(--muted); }
+.button { display: inline-block; padding: 11px 22px; border: 2px solid var(--yellow); border-radius: 8px; color: var(--yellow); text-decoration: none; }
+.button:hover { background: var(--yellow); color: var(--bg); }
+
+/* Video cards */
+.videos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 28px 24px; margin: 0; padding: 0; list-style: none; }
+.videos a { display: block; text-decoration: none; }
+.videos img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid var(--line); border-radius: 8px; }
+.videos strong { display: block; margin-top: 10px; font-weight: 400; line-height: 1.35; }
+.videos a:hover img { border-color: var(--yellow); }
+.videos span { display: block; margin-top: 4px; color: var(--muted); font-size: 17px; line-height: 1.4; }
+.chapters { display: flex; flex-wrap: wrap; gap: 0 26px; margin: 20px 0 0; padding: 0; list-style: none; }
+.chapters a { display: block; padding: 10px 0; }
+
+/* Lists of papers and classes */
+.list { margin: 0; padding: 0; list-style: none; }
+.list li { display: flex; justify-content: space-between; gap: 24px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+.list li:first-child { padding-top: 0; }
+.list small { display: block; color: var(--muted); font-size: 17px; }
+.list time { flex: none; color: var(--muted); white-space: nowrap; }
